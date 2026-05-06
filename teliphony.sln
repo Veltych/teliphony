@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34723.18
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "teliphony", "teliphony\teliphony.csproj", "{6A403A73-9BDF-4F0D-A442-781C1A5F2123}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6A403A73-9BDF-4F0D-A442-781C1A5F2123}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6A403A73-9BDF-4F0D-A442-781C1A5F2123}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6A403A73-9BDF-4F0D-A442-781C1A5F2123}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6A403A73-9BDF-4F0D-A442-781C1A5F2123}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6336CD29-2AA4-4592-A546-E41BF0C7F1ED}
+	EndGlobalSection
+EndGlobal
